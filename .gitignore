@@ -1,0 +1,11 @@
+.venv/
+.env
+.idea/
+agents/EvaluationAgent/__pycache__/
+agents/EvaluationAgent/Agent_Nodes/__pycache__/
+agents/VisualCreatingAgent/__pycache__/
+agents/VisualCreatingAgent/Agent_Nodes/__pycache__/
+agents/VisualCreatingAgent/Agent_Edges/__pycache__/
+src/__pycache__/
+utils/specs/__pycache__/
+
